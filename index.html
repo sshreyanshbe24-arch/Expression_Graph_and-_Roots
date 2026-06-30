@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graph Plotter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.2/math.min.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/function-plot/dist/function-plot.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>2D Graph Plotter</h1>
+        <input
+            type="text"
+            id="equation"
+            placeholder="Enter expression (Example: x^2-4)"
+            >
+        <button onclick="plotGraph()">Plot Graph</button>
+        <div id="roots"></div>
+        <div id="graph"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
